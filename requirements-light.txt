@@ -1,0 +1,7 @@
+# Enough for reproduce_tables.py, download_data.py, the tests and notebooks/walkthrough.ipynb
+# (add jupyter to open the notebook).
+numpy
+scipy
+pandas
+matplotlib
+pytest

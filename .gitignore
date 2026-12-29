@@ -1,0 +1,10 @@
+.cache/
+data/*
+!data/README.md
+reproduced/
+__pycache__/
+*.pyc
+.venv/
+catboost_info/
+.ipynb_checkpoints/
+.pytest_cache/
