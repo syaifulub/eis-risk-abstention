@@ -1,6 +1,6 @@
 # Guaranteed-risk abstention for equivalent-circuit identification in EIS
 
-[![tests](https://github.com/syaifulub/eis-risk-abstention/actions/workflows/tests.yml/badge.svg)](https://github.com/syaifulub/eis-risk-abstention/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![tests](https://github.com/syaifulub/eis-risk-abstention/actions/workflows/tests.yml/badge.svg)](https://github.com/syaifulub/eis-risk-abstention/actions/workflows/tests.yml)
 
 Code for the manuscript
 
@@ -105,4 +105,6 @@ Please cite the article once published (details to be added). Repository: https:
 
 ## License
 
-No license has been chosen yet. Until one is added, all rights are reserved by the authors.
+The code is released under the [MIT License](LICENSE).
+
+The MIT License covers the code and the files produced by it in this repository. The public datasets that the analyses read are not redistributed here and keep their own licences (listed in `data/README.md`); in particular, the STF70 electrode spectra are CC BY-NC, so results derived from them should be reused under those terms.
