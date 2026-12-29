@@ -1,0 +1,22 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install the light dependencies
+        run: pip install numpy scipy pandas matplotlib pytest nbclient nbformat ipykernel
+      - name: Reproduce Table 5 and Supplementary Table S1 and compare with the manuscript
+        run: python reproduce_tables.py
+      - name: Run the tests (tests needing the TUM data or PyTorch are skipped)
+        run: pytest -q tests
+      - name: Execute the walkthrough notebook
+        run: python -c "import nbformat; from nbclient import NotebookClient; nb = nbformat.read('notebooks/walkthrough.ipynb', as_version=4); NotebookClient(nb, timeout=600, kernel_name='python3', resources={'metadata': {'path': 'notebooks'}}).execute()"
